@@ -80,7 +80,8 @@ PRODUCT_PACKAGES += \
     libdlbpreg \
     libspatializerparamstorage \
     libdlbvol \
-    libswdap \
+    libhwdap \
+    libshoebox \
     libswgamedap \
     libswspatializer \
     libswvqe 
